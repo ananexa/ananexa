@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hi there 👋, I'm Anahita Rostami Jam
 
-<!--
-**ananexa/ananexa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering Student & Aspiring AI Engineer focused on building practical LLM applications, RAG pipelines, and Agentic AI workflows.
 
-Here are some ideas to get you started:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_with_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anahita-rostami-24)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+#### 🛠️ Tech Stack & Tools
+- AI & Agents: LangChain, LangGraph, RAG Architectures, Prompt Engineering, Groq API
+- Languages & Backend: Python, FastAPI / Streamlit
+- Data & Search: Vector Databases, DuckDuckGo Search (ddgs)
+
+#### 📌 Featured Projects
+- [Self-Correcting Research & Writing Agent](https://github.com/ananexa/langgraph-research-agent): Stateful cyclic multi-node agent built with LangGraph, Groq LLM, and Streamlit.
