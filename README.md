@@ -2,7 +2,7 @@
 
 Computer Engineering Student & Aspiring AI Engineer focused on building practical LLM applications, RAG pipelines, and Agentic AI workflows.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_with_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anahita-rostami-24)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_with_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anahita-rostami-244409451/)
 
 ---
 
